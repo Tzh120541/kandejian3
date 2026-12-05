@@ -1,0 +1,15 @@
+{
+  "name": "看得见 · 屏幕共享与语音",
+  "short_name": "看得见",
+  "description": "给爸妈用的屏幕共享 + 语音小工具",
+  "start_url": "/watch.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05070c",
+  "theme_color": "#17a34a",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

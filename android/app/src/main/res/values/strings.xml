@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">看得见</string>
+    <string name="title">让儿女看看我的手机</string>
+    <string name="subtitle">点一下开始，把屏幕上的 6 个数字念给儿女</string>
+    <string name="start">开始共享屏幕</string>
+    <string name="stop">停止共享</string>
+    <string name="status_idle">还没有开始</string>
+    <string name="status_preparing">正在准备…</string>
+    <string name="settings">服务器设置</string>
+    <string name="server_hint">例如 ws://192.168.1.8:8787 或 wss://xxx.trycloudflare.com</string>
+    <string name="server_tip">请让儿女把服务器的地址填在这里，只需要填一次。</string>
+    <string name="hint">共享期间，儿女能看到您的屏幕，也能和您说话。不想共享了，点红色的“停止共享”。</string>
+    <string name="code_hint">把这 6 个数字告诉儿女</string>
+    <string name="notif_channel">屏幕共享</string>
+    <string name="notif_title">看得见 · 正在共享屏幕</string>
+    <string name="notif_text">儿女可以看到您的屏幕。点一下回到应用。</string>
+    <string name="notif_stop">停止共享</string>
+    <string name="permission_audio">需要麦克风权限，儿女才能听到您说话</string>
+    <string name="need_server">请先在下面填写服务器地址</string>
+    <string name="share_started">共享已开始，请让屏幕保持常亮</string>
+</resources>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f2f5fa" />
+  <title>让家人看我的屏幕 · 看得见</title>
+  <link rel="icon" href="/icon.svg" />
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+  <main class="wrap">
+    <div class="brand"><span class="logo">看</span><span>看得见</span></div>
+
+    <!-- 一、还没开始 -->
+    <section id="paneIdle" class="card">
+      <h1 class="lead">让儿女看看<br />我的手机屏幕</h1>
+      <button id="startBtn" class="btn big-action">
+        开始共享屏幕
+        <small>点一下，再选“整个屏幕”</small>
+      </button>
+      <p class="hint">
+        共享的时候，儿女能看到您的屏幕，也能和您说话。<br />
+        不想共享了，随时点红色的“停止”。
+      </p>
+      <div id="warn" class="notice hidden"></div>
+      <div id="mobileHelp" class="notice blue hidden">
+        <strong>手机上的浏览器不能共享屏幕。</strong><br />
+        请让儿女帮您安装「看得见」手机版：装好后打开它，点一下“开始共享”，把屏幕上的 6 位数字告诉儿女就行。
+        <div style="margin-top: 14px">
+          <a id="apkLink" class="btn btn-green btn-small hidden" href="/download/app.apk">下载安卓版</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 二、正在打开 -->
+    <section id="paneStarting" class="card hidden" style="text-align: center">
+      <div class="spin dark" style="margin: 18px auto"></div>
+      <p class="lead" style="margin: 0">正在打开屏幕共享…</p>
+      <p class="sub" style="margin: 0">请在弹出的窗口里选择“整个屏幕”，再点“共享”。</p>
+    </section>
+
+    <!-- 三、等待 / 正在共享 -->
+    <section id="paneLive" class="card hidden">
+      <div class="code-box">
+        <div class="code-label">把这 6 个数字告诉儿女</div>
+        <div class="code" id="codeText">· · · · · ·</div>
+        <div class="code-tip">儿女打开 <span id="siteUrl">本网站</span>，输入这 6 个数字</div>
+      </div>
+
+      <div class="status"><span class="dot wait" id="liveDot"></span><span id="statusText">正在等待儿女连接…</span></div>
+
+      <button id="muteBtn" class="btn btn-ghost btn-small">🔇 静音我的声音</button>
+      <button id="stopBtn" class="btn btn-red">停止共享</button>
+      <p class="hint" id="liveHint">共享期间请让手机/电脑保持亮屏，不要切换到别的页面。</p>
+      <div id="warnLive" class="notice hidden"></div>
+    </section>
+
+    <p class="foot">
+      看得见 · 只在你和儿女之间实时传画面和声音，不保存、不录像。<br />
+      <a href="/">返回首页</a>
+    </p>
+  </main>
+
+  <video id="preview" muted playsinline style="position: fixed; left: -9999px; top: 0; width: 2px; height: 2px; opacity: 0"></video>
+  <script type="module" src="/js/share.js"></script>
+</body>
+</html>

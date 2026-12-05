@@ -1,0 +1,14 @@
+{
+  "name": "kandejian",
+  "version": "1.0.0",
+  "description": "「看得见」——给爸妈用的屏幕共享 + 语音小工具（零依赖）",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js --port 8787",
+    "test": "node test/e2e.js && node test/static.js && node test/worklet.js && node test/android-static.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "private": true
+}
